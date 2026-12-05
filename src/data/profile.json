@@ -1,7 +1,8 @@
 {
   "site": {
-    "title": "Gianmarco Cavallo - Freelance front-end Developer",
-    "description": "I'm a developer based in Italy, passionate about user experience and specializing in engaging animations and micro-interactions. My primary tools of choice include: JavaScript, React, Solid.js, Astro, Svelte, and Node.js.",
+   "site": {
+  "title": "Abdalle Hassan - Web Development Student",
+  "description": "I'm a web development student at NAIT in Edmonton, Alberta, passionate about building modern, responsive web applications. My technologies include HTML, CSS, JavaScript, React, Next.js, PHP, Node.js, and MySQL."},
     "footer": {
       "year": "2026",
       "prefix": "Built on",
@@ -11,88 +12,78 @@
     }
   },
   "seo": {
-    "personName": "Gianmarco",
-    "jobTitle": "Freelance Frontend Developer",
-    "worksFor": "Self-Employed",
-    "location": "Italy",
-    "countryCode": "IT",
-    "nationality": "Italy",
-    "publisherName": "Gianmarco",
-    "sameAs": [
-      "https://www.linkedin.com/in/gianmarco-cavallo/",
-      "https://github.com/Ladvace"
-    ]
-  },
+  "personName": "Abdalle Hassan",
+  "jobTitle": "Web Development Student",
+  "worksFor": "NAIT",
+  "location": "Edmonton",
+  "countryCode": "CA",
+  "nationality": "Somalia",
+  "publisherName": "Abdalle Hassan",
+  "sameAs": [
+    "https://www.linkedin.com/in/abdalle-said-7a4340396/",
+    "https://github.com/abdallesaid"
+  ]
+},
   "intro": {
-    "welcomeLabel": "welcome",
-    "name": "Gianmarco Cavallo",
-    "summary": "a software developer with strong focus on the user experience, animations and micro interactions",
-    "socialButtons": [
-      {
-        "ariaLabel": "github profile",
-        "screenReaderLabel": "GitHub Profile",
-        "icon": "ri:github-fill",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "ariaLabel": "linkedin profile",
-        "screenReaderLabel": "Linkedin Profile",
-        "icon": "ri:linkedin-box-fill",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "ariaLabel": "dribble profile",
-        "screenReaderLabel": "Dribble Profile",
-        "icon": "ri:dribbble-fill",
-        "url": "https://dribbble.com/Ladvace_Jace"
-      }
-    ],
-    "supportLink": {
-      "url": "https://ko-fi.com/M4M71O34X",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Buy Me a Coffee at ko-fi.com"
+  "welcomeLabel": "Welcome",
+  "name": "Abdalle Hassan",
+  "summary": "A web development student passionate about building modern, user-friendly web applications and solving real-world problems.",
+  "socialButtons": [
+    {
+      "ariaLabel": "github profile",
+      "screenReaderLabel": "GitHub Profile",
+      "icon": "ri:github-fill",
+      "url": "https://github.com/abdallesaid"
     },
-    "image": {
-      "src": "/me.webp",
-      "alt": "memoji of gianmarco"
+    {
+      "ariaLabel": "linkedin profile",
+      "screenReaderLabel": "LinkedIn Profile",
+      "icon": "ri:linkedin-box-fill",
+      "url": "https://www.linkedin.com/in/abdalle-said-7a4340396/"
     }
-  },
+  ],
+  "image": {
+    "src": "/me.webp",
+    "alt": "Portrait of Abdalle Hassan"
+  }
+},
   "about": {
-    "title": "About me",
-    "intro": "Hi, I'm Gianmarco, a front-end software developer from Italy.",
-    "toolsIntro": "My primary tools of choice includes:",
-    "tools": [
-      "JavaScript",
-      "React",
-      "Solidjs",
-      "Astro",
-      "Svelte",
-      "Nodejs"
-    ],
-    "passion": "Beyond coding, I'm passionate about design, illustration, animation and 3D modelling and traveling. An unusual hobby of mine is collecting vintage passports, they're interesting pieces of history to me.",
-    "approach": "While I have some preferred tools, I always choose the best one for the job, even if it's not on my usual list. My goal is to find the right solution for each project."
-  },
+  "title": "About me",
+  "intro": "Hi, I'm Abdalle, a web development student at NAIT in Edmonton, Alberta. I enjoy building web applications and continuously improving my development skills.",
+  "toolsIntro": "My primary tools and technologies include:",
+  "tools": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "PHP",
+    "Node.js",
+    "Express",
+    "MySQL",
+    "MongoDB"
+  ],
+  "passion": "Beyond coding, I enjoy playing soccer, going to the gym, and playing video games. I also enjoy learning new technologies and working on projects that challenge me to improve.",
+  "approach": "I believe in breaking complex problems into smaller, manageable pieces. I enjoy working independently, collaborating with teammates, and continuously learning to find effective solutions to real-world problems."
+},
   "contacts": {
-    "title": "Let's start working together!",
-    "contactDetailsTitle": "Contact Details",
-    "email": "contact@gianmarcocavallo.com",
-    "location": "Italy",
-    "socialsTitle": "Socials",
-    "socialLinks": [
-      {
-        "label": "Linkedin",
-        "url": "https://www.linkedin.com/in/gianmarco-cavallo/"
-      },
-      {
-        "label": "Github",
-        "url": "https://github.com/Ladvace"
-      },
-      {
-        "label": "Discord",
-        "url": "https://discordapp.com/users/163300027618295808"
-      }
-    ]
-  },
+  "title": "Let's connect!",
+  "contactDetailsTitle": "Contact Details",
+  "email": "abdallesaid420@gmail.com",
+  "location": "Edmonton, Alberta, Canada",
+  "socialsTitle": "Socials",
+  "socialLinks": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/abdalle-said-7a4340396/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/abdallesaid"
+    }
+  ]
+},
   "timeZone": {
     "title": "Time zone",
     "zone": "America/Edmonton"
