@@ -1,5 +1,4 @@
 {
-  "site": {
    "site": {
   "title": "Abdalle Hassan - Web Development Student",
   "description": "I'm a web development student at NAIT in Edmonton, Alberta, passionate about building modern, responsive web applications. My technologies include HTML, CSS, JavaScript, React, Next.js, PHP, Node.js, and MySQL."},
@@ -9,8 +8,7 @@
       "frameworkName": "React",
       "frameworkUrl": "https://react.dev/",
       "author": "AI under the guidance of DanG-IT Professional"
-    }
-  },
+    },
   "seo": {
   "personName": "Abdalle Hassan",
   "jobTitle": "Web Development Student",
